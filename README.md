@@ -1,5 +1,21 @@
 ## My personal development environment for Arch Linux
 
+### Table of Contents
+
+- [Main tools](#main-tools)
+- [Installing steps](#installing-steps)
+  - [1. Install required packages](#1-install-required-packages)
+  - [2. Clone the repo](#2-clone-the-repo)
+  - [3. Use Stow to create symlinks](#3-use-stow-to-create-symlinks)
+  - [4. Install Tmux Plugin Manager (TPM)](#4-install-tmux-plugin-manager-tpm)
+- [What else do you need to install](#what-else-do-you-need-to-install)
+  - [1. Neovim](#1-neovim)
+  - [2. Tmux](#2-tmux)
+  - [3. Kitty](#3-kitty)
+  - [4. zsh](#4-zsh)
+  - [5. Firefox](#5-firefox)
+- [Note](#note)
+
 ### Main tools
 
 - pacman (pkg manager)
@@ -21,7 +37,7 @@ sudo pacman -S git stow neovim tmux kitty zsh firefox
 ### 2. Clone the repo
 
 ```bash
-git clone [https://github.com/TqvNoCode/Arch](https://github.com/TqvNoCode/Arch) ~/dotfiles
+git clone https://github.com/TqvNoCode/Arch ~/dotfiles
 cd ~/dotfiles
 ```
 
