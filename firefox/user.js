@@ -20,15 +20,10 @@ user_pref("browser.sessionstore.interval", 300000);
 // Rendering the first frame immediately
 user_pref("nglayout.initialpaint.delay", 0);
 
-
 user_pref("middlemouse.paste", false);
 
 user_pref("accessibility.typeaheadfind", false);
 user_pref("accessibility.typeaheadfind.autostart", false);
-
-// Always show real URL
-user_pref("browser.urlbar.trimURLs", false);
-user_pref("browser.urlbar.formatting.enabled", false);
 
 // Allow firefox load file chrome/userChrome.css
 user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);

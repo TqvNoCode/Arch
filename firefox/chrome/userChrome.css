@@ -169,9 +169,11 @@ background: var(--toolbar-bgcolor, Canvas) !important;
 #TabsToolbar #firefox-view-button[open] > .toolbarbutton-icon .tab-background,
 .tabbrowser-tab:is([visuallyselected], [multiselected]) .tab-background {
   background: none !important;
+  border: 0 !important;
+  border-bottom: 2px solid transparent !important;
+  border-image: linear-gradient(90deg, #9059ff 0%, #ff4aa2 50%, #ffbd4f 100%) 1 !important;
+  border-radius: 0 !important;
   box-shadow: none !important;
-  border-bottom-right-radius: 0 !important;
-  border-bottom-left-radius: 0 !important;
 }
 
 .tabbrowser-tab:hover .tab-background {
